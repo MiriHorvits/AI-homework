@@ -1,0 +1,6 @@
+@CalendarServer.Api_HostAddress = http://localhost:5270
+
+GET {{CalendarServer.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
